@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Final-Project-TA Suite" verbose="1" parallel="classes" thread-count="2">
+
+    <listeners>
+        <listener class-name="org.example.AllureTestListener"/>
+    </listeners>
+
+    <test name="UI Tests">
+        <classes>
+            <class name="org.example.ui.RegisterUserTest"/>
+            <class name="org.example.ui.LoginTestCases"/>
+            <class name="org.example.ui.ContactUsFormSubmissionTest"/>
+            <class name="org.example.ui.ProductsPageTest"/>
+            <class name="org.example.ui.SubscriptionTestCases"/>
+        </classes>
+    </test>
+
+    <test name="API Tests">
+        <classes>
+            <class name="org.example.api.ProductsApiTests"/>
+            <class name="org.example.api.UserApiLoginTests"/>
+            <class name="org.example.api.SearchApiTests"/>
+        </classes>
+    </test>
+
+</suite>
